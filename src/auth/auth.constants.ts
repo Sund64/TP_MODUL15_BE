@@ -1,0 +1,5 @@
+// [Jurnal Modul 15 - Bagian A.1 | TP Soal 4 Bagian A - JWT_SECRET dari Environment]
+// Nilai dibaca dari environment variable. Fallback hanya untuk kemudahan
+// menjalankan di lokal; di PRODUKSI, JWT_SECRET WAJIB berupa string acak panjang (48 byte base64url).
+export const JWT_SECRET = process.env.JWT_SECRET ?? 'dev-secret-ganti-di-produksi';
+export const JWT_EXPIRES_IN = process.env.JWT_EXPIRES_IN ?? '1d';
